@@ -46,7 +46,7 @@ runs elsewhere says so in that column.
 | [articleMetricsBadges](https://github.com/OJSBR/articleMetricsBadges) | OJS | generic | Article-level metric badges from PlumX, Dimensions and Altmetric, each provider and each position (article page, sidebar block) switchable on its own; renders only on articles with a DOI, every provider disabled by default with its terms of use documented | 3.3 · 3.4 · 3.5 |
 | [epubJsViewer](https://github.com/OJSBR/epubJsViewer) | OJS · OPS · OMP | generic | Embedded EPUB galley reader with zoom, table of contents and reading modes, powered by epub.js; continues the `epubViewer` by Lepidus Tecnologia, discontinued in 2025 when its Bibi reading engine stopped being maintained, and never released for 3.5 | 3.5 |
 | [ojsbrWebhook](https://github.com/OJSBR/ojsbrWebhook) | OJS | generic | Sends HTTP webhooks when submissions are created and articles published | 3.4 |
-| [ojsbrServices](https://github.com/OJSBR/ojsbrServices) | OJS | generic | Creates and follows OJSBR service orders (JATS XML markup) from the journal, against the OJSBR connector | 3.5 |
+| [ojsbrServices](https://github.com/OJSBR/ojsbrServices) | OJS | generic | Creates and follows OJSBR service orders (JATS XML markup) from the journal, against the OJSBR connector | 3.3 · 3.4 · 3.5 |
 | [accessibility](https://github.com/OJSBR/accessibility) | OJS · OMP | block | Sidebar accessibility controls for readers: zoom in/out, high-contrast toggle and reset (preferences persist across pages) | 3.3 · 3.4 · 3.5 |
 | [languageToggleByFlag](https://github.com/OJSBR/languageToggleByFlag) | OJS · OPS · OMP | block | Sidebar language switcher with country flags (also works on OMP/OPS); adapted for 3.5 by OJSBR, original by Lepidus Tecnologia | 3.5 |
 | [vlibras](https://github.com/OJSBR/vlibras) | OJS · OMP | block | Embeds the VLibras widget (the Brazilian government's Portuguese→Libras sign-language translator) with its floating avatar | 3.3 · 3.4 · 3.5 |
@@ -84,52 +84,56 @@ Each repository's README has full installation, configuration and credits.
 Direct installable packages (`.tar.gz`). Pick the one matching your OJS/OMP version and
 upload it via **Settings → Website → Plugins → Upload A New Plugin**.
 
+The first number of an OJSBR version names the application line: **5**.x.x.x for OJS/OMP 3.5,
+**4**.x.x.x for 3.4 and **3**.x.x.x for OJS 3.3, so an installation that upgrades OJS/OMP is always
+offered the newer line. Builds of other authors' plugins keep their own numbers.
+
 | Plugin | Software | OJS/OMP 3.5 | OJS/OMP 3.4 | OJS 3.3 |
 |--------|----------|-------------|-------------|---------|
-| blindReviewGuard | OJS | [⬇ 1.0.2.0](https://github.com/OJSBR/blindReviewGuard/releases/download/1.0.2.0/blindReviewGuard-1.0.2.0.tar.gz) | — | — |
-| coauthorAlert | OJS | [⬇ 1.0.1.0](https://github.com/OJSBR/coauthorAlert/releases/download/1.0.1.0/coauthorAlert-1.0.1.0.tar.gz) | — | — |
-| coAuthorParticipants | OJS | [⬇ 1.0.1.0](https://github.com/OJSBR/coAuthorParticipants/releases/download/1.0.1.0/coAuthorParticipants-1.0.1.0.tar.gz) | — | — |
-| viewcounter | OJS | [⬇ 1.3.1.0](https://github.com/OJSBR/viewcounter/releases/download/1.3.1.0/viewcounter-1.3.1.0.tar.gz) | [⬇ 1.1.2.0](https://github.com/OJSBR/viewcounter/releases/download/1.1.2.0/viewcounter-1.1.2.0.tar.gz) | — |
+| blindReviewGuard | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/blindReviewGuard/releases/download/5.0.0.0/blindReviewGuard-5.0.0.0.tar.gz) | — | — |
+| coauthorAlert | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/coauthorAlert/releases/download/5.0.0.0/coauthorAlert-5.0.0.0.tar.gz) | — | — |
+| coAuthorParticipants | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/coAuthorParticipants/releases/download/5.0.0.0/coAuthorParticipants-5.0.0.0.tar.gz) | — | — |
+| viewcounter | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/viewcounter/releases/download/5.0.0.0/viewcounter-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/viewcounter/releases/download/4.0.0.0/viewcounter-4.0.0.0.tar.gz) | — |
 | mostRead | OJS · OMP | [⬇ 3.5.0.7](https://github.com/OJSBR/mostRead/releases/download/3.5.0.7/mostRead-3.5.0.7.tar.gz) | [⬇ 3.4.0.4](https://github.com/OJSBR/mostRead/releases/download/3.4.0.4/mostRead-3.4.0.4.tar.gz) | — |
-| whatsAppContributor | OJS | [⬇ 1.4.0.1](https://github.com/OJSBR/whatsAppContributor/releases/download/1.4.0.1/whatsAppContributor-1.4.0.1.tar.gz) | [⬇ 1.4.0.1](https://github.com/OJSBR/whatsAppContributor/releases/download/1.4.0.1-ojs3.4/whatsAppContributor-1.4.0.1-ojs3.4.tar.gz) | — |
-| reviewerLattes | OJS | [⬇ 1.1.0.0](https://github.com/OJSBR/reviewerLattes/releases/download/1.1.0.0/reviewerLattes-1.1.0.0.tar.gz) | — | — |
-| visitorMap | OJS · OMP | [⬇ 1.2.0.0](https://github.com/OJSBR/visitorMap/releases/download/1.2.0.0/visitorMap-1.2.0.0.tar.gz) | — | — |
-| ojsbrTestBanner | OJS | [⬇ 1.1.0.0](https://github.com/OJSBR/ojsbrTestBanner/releases/download/1.1.0.0/ojsbrTestBanner-1.1.0.0.tar.gz) | — | — |
+| whatsAppContributor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/whatsAppContributor/releases/download/5.0.0.0/whatsAppContributor-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/whatsAppContributor/releases/download/4.0.0.0/whatsAppContributor-4.0.0.0.tar.gz) | — |
+| reviewerLattes | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/reviewerLattes/releases/download/5.0.0.0/reviewerLattes-5.0.0.0.tar.gz) | — | — |
+| visitorMap | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/visitorMap/releases/download/5.0.0.0/visitorMap-5.0.0.0.tar.gz) | — | — |
+| ojsbrTestBanner | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrTestBanner/releases/download/5.0.0.0/ojsbrTestBanner-5.0.0.0.tar.gz) | — | — |
 | doiInSummary | OJS · OPS · OMP | [⬇ 3.5.1.0](https://github.com/OJSBR/doiInSummary/releases/download/3.5.1.0/doiInSummary-3.5.1.0.tar.gz) | [⬇ 3.4.0.4](https://github.com/OJSBR/doiInSummary/releases/download/3.4.0.4/doiInSummary-3.4.0.4.tar.gz) | — |
-| ojsbrFilenameRename | OJS · OMP | [⬇ 1.2.1.0](https://github.com/OJSBR/ojsbrFilenameRename/releases/download/1.2.1.0/ojsbrFilenameRename-1.2.1.0.tar.gz) | [⬇ 1.2.0.1](https://github.com/OJSBR/ojsbrFilenameRename/releases/download/1.2.0.1-ojs3.4/ojsbrFilenameRename-1.2.0.1-ojs3.4.tar.gz) | — |
-| orcidManualEntry | OJS · OMP | [⬇ 1.1.6.0](https://github.com/OJSBR/orcidManualEntry/releases/download/1.1.6.0/orcidManualEntry-1.1.6.0.tar.gz) | — | — |
-| requiredAuthorMetadata | OJS · OMP | [⬇ 1.2.0.0](https://github.com/OJSBR/requiredAuthorMetadata/releases/download/1.2.0.0/requiredAuthorMetadata-1.2.0.0.tar.gz) | — | — |
-| quickSubmitAuthorDefaults | OJS | [⬇ 1.1.0.0](https://github.com/OJSBR/quickSubmitAuthorDefaults/releases/download/1.1.0.0/quickSubmitAuthorDefaults-1.1.0.0.tar.gz) | — | — |
-| ojsbrReviewerMagicLink | OJS | [⬇ 1.0.0.0](https://github.com/OJSBR/ojsbrReviewerMagicLink/releases/download/1.0.0.0/ojsbrReviewerMagicLink-1.0.0.0.tar.gz) | — | — |
-| reviewerRecommendationManager | OJS | [⬇ 1.0.4.1](https://github.com/OJSBR/reviewerRecommendationManager/releases/download/1.0.4.1/reviewerRecommendationManager-1.0.4.1.tar.gz) | [⬇ 1.0.4.2](https://github.com/OJSBR/reviewerRecommendationManager/releases/download/1.0.4.2-ojs3.4/reviewerRecommendationManager-1.0.4.2-ojs3.4.tar.gz) | — |
-| accessibility | OJS | [⬇ 1.0.2.1](https://github.com/OJSBR/accessibility/releases/download/1.0.2.1/accessibility-1.0.2.1.tar.gz) | [⬇ 1.0.2.1](https://github.com/OJSBR/accessibility/releases/download/1.0.2.1-ojs3.4/accessibility-1.0.2.1-ojs3.4.tar.gz) | [⬇ 1.0.2.1](https://github.com/OJSBR/accessibility/releases/download/1.0.2.1-ojs3.3/accessibility-1.0.2.1-ojs3.3.tar.gz) |
-| vlibras | OJS | [⬇ 1.0.1.1](https://github.com/OJSBR/vlibras/releases/download/1.0.1.1/vlibras-1.0.1.1.tar.gz) | [⬇ 1.0.1.1](https://github.com/OJSBR/vlibras/releases/download/1.0.1.1-ojs3.4/vlibras-1.0.1.1-ojs3.4.tar.gz) | [⬇ 1.0.1.1](https://github.com/OJSBR/vlibras/releases/download/1.0.1.1-ojs3.3/vlibras-1.0.1.1-ojs3.3.tar.gz) |
-| articleMetricsBadges | OJS | [⬇ 1.1.1.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/1.1.1.0/articleMetricsBadges-1.1.1.0.tar.gz) | [⬇ 1.1.1.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/1.1.1.0-ojs3.4/articleMetricsBadges-1.1.1.0-ojs3.4.tar.gz) | [⬇ 1.1.1.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/1.1.1.0-ojs3.3/articleMetricsBadges-1.1.1.0-ojs3.3.tar.gz) |
+| ojsbrFilenameRename | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrFilenameRename/releases/download/5.0.0.0/ojsbrFilenameRename-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrFilenameRename/releases/download/4.0.0.0/ojsbrFilenameRename-4.0.0.0.tar.gz) | — |
+| orcidManualEntry | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/orcidManualEntry/releases/download/5.0.0.0/orcidManualEntry-5.0.0.0.tar.gz) | — | — |
+| requiredAuthorMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/requiredAuthorMetadata/releases/download/5.0.0.0/requiredAuthorMetadata-5.0.0.0.tar.gz) | — | — |
+| quickSubmitAuthorDefaults | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/quickSubmitAuthorDefaults/releases/download/5.0.0.0/quickSubmitAuthorDefaults-5.0.0.0.tar.gz) | — | — |
+| ojsbrReviewerMagicLink | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrReviewerMagicLink/releases/download/5.0.0.0/ojsbrReviewerMagicLink-5.0.0.0.tar.gz) | — | — |
+| reviewerRecommendationManager | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/reviewerRecommendationManager/releases/download/5.0.0.0/reviewerRecommendationManager-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/reviewerRecommendationManager/releases/download/4.0.0.0/reviewerRecommendationManager-4.0.0.0.tar.gz) | — |
+| accessibility | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/accessibility/releases/download/5.0.0.0/accessibility-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/accessibility/releases/download/4.0.0.0/accessibility-4.0.0.0.tar.gz) | [⬇ 3.0.0.0](https://github.com/OJSBR/accessibility/releases/download/3.0.0.0/accessibility-3.0.0.0.tar.gz) |
+| vlibras | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/vlibras/releases/download/5.0.0.0/vlibras-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/vlibras/releases/download/4.0.0.0/vlibras-4.0.0.0.tar.gz) | [⬇ 3.0.0.0](https://github.com/OJSBR/vlibras/releases/download/3.0.0.0/vlibras-3.0.0.0.tar.gz) |
+| articleMetricsBadges | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/5.0.0.0/articleMetricsBadges-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/4.0.0.0/articleMetricsBadges-4.0.0.0.tar.gz) | [⬇ 3.0.0.0](https://github.com/OJSBR/articleMetricsBadges/releases/download/3.0.0.0/articleMetricsBadges-3.0.0.0.tar.gz) |
 | recommendByAuthor | OJS | [⬇ 2.0.0.3](https://github.com/OJSBR/recommendByAuthor/releases/download/2.0.0.3/recommendByAuthor-2.0.0.3.tar.gz) | — | [⬇ 2.0.0.1](https://github.com/OJSBR/recommendByAuthor/releases/download/2.0.0.1-ojs3.3/recommendByAuthor-2.0.0.1-ojs3.3.tar.gz) |
 | recommendBySimilarity | OJS | [⬇ 2.0.0.5](https://github.com/OJSBR/recommendBySimilarity/releases/download/2.0.0.5/recommendBySimilarity-2.0.0.5.tar.gz) | — | [⬇ 2.0.0.1](https://github.com/OJSBR/recommendBySimilarity/releases/download/2.0.0.1-ojs3.3/recommendBySimilarity-2.0.0.1-ojs3.3.tar.gz) |
-| staticEditorialTeam | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/staticEditorialTeam/releases/download/1.0.2.0/staticEditorialTeam-1.0.2.0.tar.gz) | — | — |
-| classicUserEditor | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/classicUserEditor/releases/download/1.0.2.0/classicUserEditor-1.0.2.0.tar.gz) | — | — |
-| ojsbrUserRoleFilter | OJS · OMP | [⬇ 1.0.1.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/1.0.1.0/ojsbrUserRoleFilter-1.0.1.0.tar.gz) | — | — |
-| authorContributorEditor | OJS | [⬇ 1.0.0.2](https://github.com/OJSBR/authorContributorEditor/releases/download/1.0.0.2/authorContributorEditor-1.0.0.2.tar.gz) | — | — |
-| reviewerDirectory | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/reviewerDirectory/releases/download/1.0.2.0/reviewerDirectory-1.0.2.0.tar.gz) | — | — |
+| staticEditorialTeam | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/staticEditorialTeam/releases/download/5.0.0.0/staticEditorialTeam-5.0.0.0.tar.gz) | — | — |
+| classicUserEditor | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/classicUserEditor/releases/download/5.0.0.0/classicUserEditor-5.0.0.0.tar.gz) | — | — |
+| ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
+| authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
+| reviewerDirectory | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.0.0/reviewerDirectory-5.0.0.0.tar.gz) | — | — |
 | ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.0.0/ojsbrSubmissionQueueReport-5.0.0.0.tar.gz) | — | — |
 | controlledVocabSplitter | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/1.0.2.0/controlledVocabSplitter-1.0.2.0.tar.gz) | — | — |
-| crossrefConference | OJS | [⬇ 1.0.1.0](https://github.com/OJSBR/crossrefConference/releases/download/1.0.1.0/crossrefConference-1.0.1.0.tar.gz) | — | — |
+| crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
 | languageToggleByFlag | OJS | [⬇ 3.5.0.7](https://github.com/OJSBR/languageToggleByFlag/releases/download/3.5.0.7/languageToggleByFlag-3.5.0.7.tar.gz) | — | — |
 | pln | OJS | [⬇ 4.0.0.3](https://github.com/OJSBR/pln/releases/download/4.0.0.3/pln-4.0.0.3.tar.gz) | — | — |
 | shariff | OJS | [⬇ 3.5.1.3](https://github.com/OJSBR/shariff/releases/download/3.5.1.3/shariff-3.5.1.3.tar.gz) | — | — |
-| epubJsViewer | OJS · OPS · OMP | [⬇ 1.2.1.0](https://github.com/OJSBR/epubJsViewer/releases/download/1.2.1.0/epubJsViewer-1.2.1.0.tar.gz) | — | — |
+| epubJsViewer | OJS · OPS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/epubJsViewer/releases/download/5.0.0.0/epubJsViewer-5.0.0.0.tar.gz) | — | — |
 | citations | OJS | [⬇ 3.5.0.3](https://github.com/OJSBR/citations/releases/download/3.5.0.3/citations-3.5.0.3.tar.gz) | — | — |
-| ojsbrWebhook | OJS | — | [⬇ 1.1.0.0](https://github.com/OJSBR/ojsbrWebhook/releases/download/1.1.0.0/ojsbrWebhook-1.1.0.0.tar.gz) | — |
-| ojsbrServices | OJS | [⬇ 1.0.1.0](https://github.com/OJSBR/ojsbrServices/releases/download/1.0.1.0/ojsbrServices-1.0.1.0.tar.gz) | — | — |
-| customMetadata | OJS · OMP | [⬇ 1.1.0.0](https://github.com/OJSBR/customMetadata/releases/download/1.1.0.0/customMetadata-1.1.0.0.tar.gz) | [⬇ 1.0.1.2](https://github.com/OJSBR/customMetadata/releases/download/1.0.1.2-omp3.4/customMetadata-1.0.1.2-omp3.4.tar.gz) | — |
+| ojsbrWebhook | OJS | — | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrWebhook/releases/download/4.0.0.0/ojsbrWebhook-4.0.0.0.tar.gz) | — |
+| ojsbrServices | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/5.0.0.0/ojsbrServices-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/4.0.0.0/ojsbrServices-4.0.0.0.tar.gz) | [⬇ 3.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/3.0.0.0/ojsbrServices-3.0.0.0.tar.gz) |
+| customMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/customMetadata/releases/download/5.0.0.0/customMetadata-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/customMetadata/releases/download/4.0.0.0/customMetadata-4.0.0.0.tar.gz) | — |
 | crossref | OMP | [⬇ 1.0.0.8](https://github.com/OJSBR/crossref/releases/download/1.0.0.8/crossref-1.0.0.8.tar.gz) | [⬇ 1.0.0.8](https://github.com/OJSBR/crossref/releases/download/1.0.0.8-omp3.4/crossref-1.0.0.8-omp3.4.tar.gz) | — |
-| assignEditorGeneral | OMP | [⬇ 1.1.0.0](https://github.com/OJSBR/assignEditorGeneral/releases/download/1.1.0.0/assignEditorGeneral-1.1.0.0.tar.gz) | — | — |
-| quickSubmitOmp | OMP | [⬇ 1.0.0.0](https://github.com/OJSBR/quickSubmitOmp/releases/download/1.0.0.0/quickSubmitOmp-1.0.0.0.tar.gz) | — | — |
-| requiredMultilingualMetadata | OJS · OMP | [⬇ 1.1.1.0](https://github.com/OJSBR/requiredMultilingualMetadata/releases/download/1.1.1.0/requiredMultilingualMetadata-1.1.1.0.tar.gz) | — | — |
-| audioPlayer | OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/audioPlayer/releases/download/1.0.2.0-omp3.5/audioPlayer-1.0.2.0-omp3.5.tar.gz) | — | — |
-| pdfFlipbook | OMP | [⬇ 0.5.0.0](https://github.com/OJSBR/pdfFlipbook/releases/download/0.5.0.0-omp3.5/pdfFlipbook-0.5.0.0-omp3.5.tar.gz) | — | — |
-| keywordCloudClassicBeautiful | OJS · OMP | [⬇ 1.0.3.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/1.0.3.0/keywordCloudClassicBeautiful-1.0.3.0.tar.gz) | [⬇ 1.0.3.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/1.0.3.0-ojs3.4/keywordCloudClassicBeautiful-1.0.3.0-ojs3.4.tar.gz) | — |
+| assignEditorGeneral | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/assignEditorGeneral/releases/download/5.0.0.0/assignEditorGeneral-5.0.0.0.tar.gz) | — | — |
+| quickSubmitOmp | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/quickSubmitOmp/releases/download/5.0.0.0/quickSubmitOmp-5.0.0.0.tar.gz) | — | — |
+| requiredMultilingualMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/requiredMultilingualMetadata/releases/download/5.0.0.0/requiredMultilingualMetadata-5.0.0.0.tar.gz) | — | — |
+| audioPlayer | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/audioPlayer/releases/download/5.0.0.0/audioPlayer-5.0.0.0.tar.gz) | — | — |
+| pdfFlipbook | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/pdfFlipbook/releases/download/5.0.0.0/pdfFlipbook-5.0.0.0.tar.gz) | — | — |
+| keywordCloudClassicBeautiful | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/5.0.0.0/keywordCloudClassicBeautiful-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/4.0.0.0/keywordCloudClassicBeautiful-4.0.0.0.tar.gz) | — |
 
 > The **latest** package of each plugin is always on its repository's *Releases* page.
 
@@ -169,7 +173,10 @@ suportada do PKP (`stable-3_5_0`, `stable-3_4_0`, …) e pacotes instaláveis em
 3. Como alternativa, clone a branch da sua versão direto em `plugins/generic/` (ou
    `plugins/blocks/` para plugins de bloco).
 
-Links diretos de download de cada versão estão na tabela **[Downloads](#downloads)** acima.
+Links diretos de download de cada versão estão na tabela **[Downloads](#downloads)** acima. O
+primeiro número da versão OJSBR indica a linha da aplicação: **5**.x.x.x para OJS/OMP 3.5,
+**4**.x.x.x para 3.4 e **3**.x.x.x para OJS 3.3 — quem atualiza o OJS/OMP sempre recebe a linha
+nova. Builds de plugins de outros autores mantêm a numeração própria.
 Cada repositório traz README completo com instalação, configuração e créditos.
 
 ### Créditos
