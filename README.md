@@ -115,8 +115,8 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | classicUserEditor | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/classicUserEditor/releases/download/5.0.0.0/classicUserEditor-5.0.0.0.tar.gz) | — | — |
 | ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
 | authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
-| reviewerDirectory | OJS · OMP | [⬇ 5.0.1.0](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.0/reviewerDirectory-5.0.1.0.tar.gz) | — | — |
-| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.0.0/ojsbrSubmissionQueueReport-5.0.0.0.tar.gz) | — | — |
+| reviewerDirectory | OJS · OMP | [⬇ 5.0.1.1](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) | — | — |
+| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.1.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.1.0/ojsbrSubmissionQueueReport-5.0.1.0.tar.gz) | — | — |
 | controlledVocabSplitter | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/1.0.2.0/controlledVocabSplitter-1.0.2.0.tar.gz) | — | — |
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
 | languageToggleByFlag | OJS | [⬇ 3.5.0.7](https://github.com/OJSBR/languageToggleByFlag/releases/download/3.5.0.7/languageToggleByFlag-3.5.0.7.tar.gz) | — | — |
