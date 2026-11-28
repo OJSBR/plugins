@@ -41,6 +41,7 @@ runs elsewhere says so in that column.
 | [authorContributorEditor](https://github.com/OJSBR/authorContributorEditor) | OJS | generic | Gives authors back the editing of the contributor list of their own submissions when their user group is allowed to edit submission metadata, as in 3.3/3.4 | 3.5 |
 | [reviewerDirectory](https://github.com/OJSBR/reviewerDirectory) | OJS · OMP | generic | Reviewer directory for editors: tiles for the groups of the pool, indices of the journal, one situation per reviewer that adds up, advanced filters, chosen columns, CSV or XLSX export, and the roster (nominata) of a period or issue with its text ready to publish; the numbers OJS shows when choosing a reviewer come from the same core query | 3.5 |
 | [ojsbrSubmissionQueueReport](https://github.com/OJSBR/ojsbrSubmissionQueueReport) | OJS | generic | Submission report for editors: the dashboard lists with the same numbers as its side menu, a main situation per submission that adds up, the filters of the dashboard, the assigned editors and the reviewers of the current round with their deadlines, the last decision, and a CSV or XLSX export of what is filtered | 3.5 |
+| [ojsbrSearch](https://github.com/OJSBR/ojsbrSearch) | OJS | generic | Faster, lighter replacement for the OJS search: answers from its own MySQL/MariaDB full-text index of the metadata (titles, abstracts, authors, keywords, subjects), with the same search page, fields, filters and orders; no file content is indexed, and the core search stays as the fallback | 3.5 |
 | [controlledVocabSplitter](https://github.com/OJSBR/controlledVocabSplitter) | OJS · OMP | generic | Splits keywords, subjects, disciplines and supporting agencies pasted as a single line into separate terms whenever a publication is saved or imported (semicolon, comma or period; keeps legal references and species initials whole) | 3.5 |
 | [crossrefConference](https://github.com/OJSBR/crossrefConference) | OJS | generic | Deposits DOIs with Crossref as conference proceedings (`<conference>`/`<conference_paper>`) instead of journal records, as a DOI registration agency: event name, edition number, dates and location, and the proceedings DOI the papers hang off | 3.5 |
 | [articleMetricsBadges](https://github.com/OJSBR/articleMetricsBadges) | OJS | generic | Article-level metric badges from PlumX, Dimensions and Altmetric, each provider and each position (article page, sidebar block) switchable on its own; renders only on articles with a DOI, every provider disabled by default with its terms of use documented | 3.3 · 3.4 · 3.5 |
@@ -67,6 +68,7 @@ runs elsewhere says so in that column.
 | [requiredMultilingualMetadata](https://github.com/OJSBR/requiredMultilingualMetadata) | OJS · OMP | generic | Require the title, abstract and keywords in languages beyond the submission language | 3.5 |
 | [audioPlayer](https://github.com/OJSBR/audioPlayer) | OMP | generic | Turns a book's audio files into a listenable audiobook: play button per file, player bar with in-track seeking, continuous playback, adjustable speed and resume where the listener stopped; serves the file itself with full HTTP Range support, because the core answers `Accept-Ranges: none` | 3.5 |
 | [pdfFlipbook](https://github.com/OJSBR/pdfFlipbook) | OMP | generic | Page-turning (flipbook) reading mode for PDF monographs, beside the native PDF viewer and never replacing it — the flipbook paints to canvas, so it has no text selection or screen-reader access. A press may put the button in place of the PDF link, with or without the PDF label. StPageFlip + PDF.js, vendored | 3.5 |
+| [ojsbrSearchOmp](https://github.com/OJSBR/ojsbrSearchOmp) | OMP | generic | The OMP edition of ojsbrSearch: the catalog search answers from its own MySQL/MariaDB full-text index of the book metadata, with the same search page, fields and orders; no file content is indexed | 3.5 |
 
 ## Installing a plugin
 
@@ -116,7 +118,8 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
 | authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
 | reviewerDirectory | OJS · OMP | [⬇ 5.0.1.1](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) | — | — |
-| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.1.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.1.0/ojsbrSubmissionQueueReport-5.0.1.0.tar.gz) | — | — |
+| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.1.1](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.1.1/ojsbrSubmissionQueueReport-5.0.1.1.tar.gz) | — | — |
+| ojsbrSearch | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrSearch/releases/download/5.0.0.0/ojsbrSearch-5.0.0.0.tar.gz) | — | — |
 | controlledVocabSplitter | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/1.0.2.0/controlledVocabSplitter-1.0.2.0.tar.gz) | — | — |
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
 | languageToggleByFlag | OJS | [⬇ 3.5.0.7](https://github.com/OJSBR/languageToggleByFlag/releases/download/3.5.0.7/languageToggleByFlag-3.5.0.7.tar.gz) | — | — |
@@ -133,6 +136,7 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | requiredMultilingualMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/requiredMultilingualMetadata/releases/download/5.0.0.0/requiredMultilingualMetadata-5.0.0.0.tar.gz) | — | — |
 | audioPlayer | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/audioPlayer/releases/download/5.0.0.0/audioPlayer-5.0.0.0.tar.gz) | — | — |
 | pdfFlipbook | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/pdfFlipbook/releases/download/5.0.0.0/pdfFlipbook-5.0.0.0.tar.gz) | — | — |
+| ojsbrSearchOmp | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrSearchOmp/releases/download/5.0.0.0/ojsbrSearchOmp-5.0.0.0.tar.gz) | — | — |
 | keywordCloudClassicBeautiful | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/5.0.0.0/keywordCloudClassicBeautiful-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/keywordCloudClassicBeautiful/releases/download/4.0.0.0/keywordCloudClassicBeautiful-4.0.0.0.tar.gz) | — |
 
 > The **latest** package of each plugin is always on its repository's *Releases* page.
