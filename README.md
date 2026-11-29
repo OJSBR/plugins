@@ -56,7 +56,7 @@ runs elsewhere says so in that column.
 | [recommendBySimilarity](https://github.com/OJSBR/recommendBySimilarity) | OJS | generic | Original recommendBySimilarity by PKP/SFU, rewritten by OJSBR: the "similar articles" list is materialised by a scheduled task and read from a table, instead of running a ranked search-index query with correlated subqueries on every article view; same terms and same ordering as the core | 3.3 · 3.5 |
 | [citations](https://github.com/OJSBR/citations) | OJS | generic | Citation counts and the list of citing works from Crossref Cited-by, Scopus, Europe PMC and Google Scholar on the article page — OJS 3.5 fork of `RBoelter/citations`, the original plugin by Ronny Bölter, which stops at 3.4 | 3.5 |
 | [pln](https://github.com/OJSBR/pln) | OJS | generic | PKP Preservation Network (PLN / PKP PN) — unofficial OJS 3.5 build (based on pkp/pln#117); superseded by the official release 4.0.0.0 in PKP's Plugin Gallery, no further builds | 3.5 |
-| [shariff](https://github.com/OJSBR/shariff) | OJS | generic | Privacy-friendly social media share buttons (Shariff) — unofficial OJS/OMP 3.5 build of ojsde/shariff with the Portuguese fixes proposed in ojsde/shariff#54, maintained until the official release | 3.5 |
+| [shariff](https://github.com/OJSBR/shariff) | OJS | generic | Privacy-friendly social media share buttons (Shariff) — unofficial OJS/OMP 3.5 build of ojsde/shariff with the Portuguese fixes of ojsde/shariff#54, the backend-URL fix of ojsde/shariff#55–57 and a fix for journals without services, maintained until the official release | 3.5 |
 
 ### OMP (Open Monograph Press)
 
@@ -123,7 +123,7 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
 | languageToggleByFlag | OJS | [⬇ 3.5.0.7](https://github.com/OJSBR/languageToggleByFlag/releases/download/3.5.0.7/languageToggleByFlag-3.5.0.7.tar.gz) | — | — |
 | pln | OJS | [⬇ 4.0.0.3](https://github.com/OJSBR/pln/releases/download/4.0.0.3/pln-4.0.0.3.tar.gz) | — | — |
-| shariff | OJS | [⬇ 3.5.1.3](https://github.com/OJSBR/shariff/releases/download/3.5.1.3/shariff-3.5.1.3.tar.gz) | — | — |
+| shariff | OJS | [⬇ 3.5.1.5](https://github.com/OJSBR/shariff/releases/download/3.5.1.5/shariff-3.5.1.5.tar.gz) | — | — |
 | epubJsViewer | OJS · OPS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/epubJsViewer/releases/download/5.0.0.0/epubJsViewer-5.0.0.0.tar.gz) | — | — |
 | citations | OJS | [⬇ 3.5.0.3](https://github.com/OJSBR/citations/releases/download/3.5.0.3/citations-3.5.0.3.tar.gz) | — | — |
 | ojsbrWebhook | OJS | — | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrWebhook/releases/download/4.0.0.0/ojsbrWebhook-4.0.0.0.tar.gz) | — |
