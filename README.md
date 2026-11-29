@@ -119,7 +119,7 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | reviewerDirectory | OJS · OMP | [⬇ 5.0.1.1](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) | — | — |
 | ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.1.1](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.1.1/ojsbrSubmissionQueueReport-5.0.1.1.tar.gz) | — | — |
 | ojsbrMcp | OJS | [⬇ 5.2.0.1](https://github.com/OJSBR/ojsbrMcp/releases/download/5.2.0.1/ojsbrMcp-5.2.0.1.tar.gz) | — | — |
-| controlledVocabSplitter | OJS · OMP | [⬇ 1.0.2.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/1.0.2.0/controlledVocabSplitter-1.0.2.0.tar.gz) | — | — |
+| controlledVocabSplitter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/5.0.0.0/controlledVocabSplitter-5.0.0.0.tar.gz) | — | — |
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
 | languageToggleByFlag | OJS | [⬇ 3.5.0.7](https://github.com/OJSBR/languageToggleByFlag/releases/download/3.5.0.7/languageToggleByFlag-3.5.0.7.tar.gz) | — | — |
 | pln | OJS | [⬇ 4.0.0.3](https://github.com/OJSBR/pln/releases/download/4.0.0.3/pln-4.0.0.3.tar.gz) | — | — |
