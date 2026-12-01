@@ -117,7 +117,7 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
 | authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
 | reviewerDirectory | OJS · OMP | [⬇ 5.0.1.1](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) | — | — |
-| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.1.1](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.1.1/ojsbrSubmissionQueueReport-5.0.1.1.tar.gz) | — | — |
+| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.2.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.2.0/ojsbrSubmissionQueueReport-5.0.2.0.tar.gz) | — | — |
 | ojsbrMcp | OJS | [⬇ 5.2.0.1](https://github.com/OJSBR/ojsbrMcp/releases/download/5.2.0.1/ojsbrMcp-5.2.0.1.tar.gz) | — | — |
 | controlledVocabSplitter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/5.0.0.0/controlledVocabSplitter-5.0.0.0.tar.gz) | — | — |
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
