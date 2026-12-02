@@ -116,8 +116,8 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | classicUserEditor | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/classicUserEditor/releases/download/5.0.0.0/classicUserEditor-5.0.0.0.tar.gz) | — | — |
 | ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
 | authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
-| reviewerDirectory | OJS · OMP | [⬇ 5.0.1.1](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) | — | — |
-| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.2.0](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.2.0/ojsbrSubmissionQueueReport-5.0.2.0.tar.gz) | — | — |
+| reviewerDirectory | OJS · OMP | [⬇ 5.0.1.2](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.2/reviewerDirectory-5.0.1.2.tar.gz) | — | — |
+| ojsbrSubmissionQueueReport | OJS | [⬇ 5.0.2.1](https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.2.1/ojsbrSubmissionQueueReport-5.0.2.1.tar.gz) | — | — |
 | ojsbrMcp | OJS | [⬇ 5.2.0.1](https://github.com/OJSBR/ojsbrMcp/releases/download/5.2.0.1/ojsbrMcp-5.2.0.1.tar.gz) | — | — |
 | controlledVocabSplitter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/controlledVocabSplitter/releases/download/5.0.0.0/controlledVocabSplitter-5.0.0.0.tar.gz) | — | — |
 | crossrefConference | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/crossrefConference/releases/download/5.0.0.0/crossrefConference-5.0.0.0.tar.gz) | — | — |
@@ -128,8 +128,8 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | citations | OJS | [⬇ 3.5.0.3](https://github.com/OJSBR/citations/releases/download/3.5.0.3/citations-3.5.0.3.tar.gz) | — | — |
 | ojsbrWebhook | OJS | — | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrWebhook/releases/download/4.0.0.0/ojsbrWebhook-4.0.0.0.tar.gz) | — |
 | ojsbrServices | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/5.0.0.0/ojsbrServices-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/4.0.0.0/ojsbrServices-4.0.0.0.tar.gz) | [⬇ 3.0.0.0](https://github.com/OJSBR/ojsbrServices/releases/download/3.0.0.0/ojsbrServices-3.0.0.0.tar.gz) |
-| customMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/customMetadata/releases/download/5.0.0.0/customMetadata-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/customMetadata/releases/download/4.0.0.0/customMetadata-4.0.0.0.tar.gz) | — |
-| crossref | OMP | [⬇ 1.0.0.8](https://github.com/OJSBR/crossref/releases/download/1.0.0.8/crossref-1.0.0.8.tar.gz) | [⬇ 1.0.0.8](https://github.com/OJSBR/crossref/releases/download/1.0.0.8-omp3.4/crossref-1.0.0.8-omp3.4.tar.gz) | — |
+| customMetadata | OJS · OMP | [⬇ 5.0.1.0](https://github.com/OJSBR/customMetadata/releases/download/5.0.1.0/customMetadata-5.0.1.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/customMetadata/releases/download/4.0.0.0/customMetadata-4.0.0.0.tar.gz) | — |
+| crossref | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/crossref/releases/download/5.0.0.0/crossref-5.0.0.0.tar.gz) | [⬇ 4.0.0.0](https://github.com/OJSBR/crossref/releases/download/4.0.0.0/crossref-4.0.0.0.tar.gz) | — |
 | assignEditorGeneral | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/assignEditorGeneral/releases/download/5.0.0.0/assignEditorGeneral-5.0.0.0.tar.gz) | — | — |
 | quickSubmitOmp | OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/quickSubmitOmp/releases/download/5.0.0.0/quickSubmitOmp-5.0.0.0.tar.gz) | — | — |
 | requiredMultilingualMetadata | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/requiredMultilingualMetadata/releases/download/5.0.0.0/requiredMultilingualMetadata-5.0.0.0.tar.gz) | — | — |
