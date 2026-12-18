@@ -115,7 +115,7 @@ offered the newer line. Builds of other authors' plugins keep their own numbers.
 | recommendByAuthor | OJS | [⬇ 2.0.0.3](https://github.com/OJSBR/recommendByAuthor/releases/download/2.0.0.3/recommendByAuthor-2.0.0.3.tar.gz) | — | [⬇ 2.0.0.1](https://github.com/OJSBR/recommendByAuthor/releases/download/2.0.0.1-ojs3.3/recommendByAuthor-2.0.0.1-ojs3.3.tar.gz) |
 | recommendBySimilarity | OJS | [⬇ 2.0.0.5](https://github.com/OJSBR/recommendBySimilarity/releases/download/2.0.0.5/recommendBySimilarity-2.0.0.5.tar.gz) | — | [⬇ 2.0.0.1](https://github.com/OJSBR/recommendBySimilarity/releases/download/2.0.0.1-ojs3.3/recommendBySimilarity-2.0.0.1-ojs3.3.tar.gz) |
 | staticEditorialTeam | OJS · OMP | [⬇ 5.0.1.0](https://github.com/OJSBR/staticEditorialTeam/releases/download/5.0.1.0/staticEditorialTeam-5.0.1.0.tar.gz) | — | — |
-| classicUserEditor | OJS · OMP | [⬇ 5.1.1.0](https://github.com/OJSBR/classicUserEditor/releases/download/5.1.1.0/classicUserEditor-5.1.1.0.tar.gz) | — | — |
+| classicUserEditor | OJS · OMP | [⬇ 5.1.2.0](https://github.com/OJSBR/classicUserEditor/releases/download/5.1.2.0/classicUserEditor-5.1.2.0.tar.gz) | — | — |
 | ojsbrUserRoleFilter | OJS · OMP | [⬇ 5.0.0.0](https://github.com/OJSBR/ojsbrUserRoleFilter/releases/download/5.0.0.0/ojsbrUserRoleFilter-5.0.0.0.tar.gz) | — | — |
 | authorContributorEditor | OJS | [⬇ 5.0.0.0](https://github.com/OJSBR/authorContributorEditor/releases/download/5.0.0.0/authorContributorEditor-5.0.0.0.tar.gz) | — | — |
 | reviewerDirectory | OJS · OMP | [⬇ 5.0.1.2](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.2/reviewerDirectory-5.0.1.2.tar.gz) | — | — |
